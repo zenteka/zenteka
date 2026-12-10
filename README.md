@@ -4,17 +4,27 @@ Scientist and data engineer (PhD in Bioinformatics, UNIL).
 I build data platforms and pipelines end to end.
 I support my work with Claude or my local AI coding agents.
 
-### Main work
-**[HiCverse](https://hicverse.unil.ch)**, a production data platform for 3D genomics:
-1,000+ harmonized Hi-C datasets, Parquet data lake (6 TB+), FastAPI, Angular, Docker, CI/CD.
-The code lives in the CSO Lab (UNIL) organisation and becomes public with our preprint.
-Live demo: [hicverse.unil.ch](https://hicverse.unil.ch)
+### Main work: HiCVerse
+**[HiCVerse](https://hicverse.unil.ch)** is a production data platform for 3D genomics: 1,000+ harmonized
+human Hi-C datasets, queryable in seconds through a web app and a REST API.
+It spans the four years of my PhD and is organised in four blocks:
 
-### Also 
-- Self-hosted infrastructure: https://github.com/zenteka/SHIP
+| Repository | What it is | Status |
+|---|---|---|
+| **HiCVerse platform** | Full-stack web platform: FastAPI REST API, Angular + D3 front end, HiGlass, Docker Compose, CI/CD, Prometheus/Grafana | 🔜 public soon |
+| **HiCVerse pipeline** | Bioinformatics + data engineering: Nextflow pipelines harmonising public Hi-C (GEO, ENCODE, 4DN) into a multi-TB Delta Lake lakehouse | 📄 with the preprint |
+| **HiCVerse orchestrator** | Human-in-the-loop automation (Dagster): discovers new public data, AI-drafted curation, curator-approved releases | 📄 with the preprint |
+| **HiCVerse analysis** | Large-scale computational analysis of 3D genome organisation across 1,000+ maps | 📄 with the preprint |
+
+➕ **HiCVerse API examples**: notebooks showing how to query HiCVerse programmatically. 🔜 coming soon
+
+Live: [hicverse.unil.ch](https://hicverse.unil.ch) · Preprint: *HiCVerse: a human-in-the-loop, self-updating platform for 3D genomics* (coming soon)
+
+### Also
+- Self-hosted infrastructure: [SHIP](https://github.com/zenteka/SHIP)
 - Earlier: neuroscience and synthetic biology (lab instruments, optogenetics)
 
 ### Stack
-Python · SQL · Nextflow · Parquet · FastAPI · Angular · Docker · CI/CD · Linux · Claude Code 
+Python · SQL · Nextflow · Dagster · Delta Lake · Polars · FastAPI · Angular · Docker · CI/CD · Linux · Claude Code
 
 📫 [karolpiera.com](https://karolpiera.com) · [LinkedIn](https://linkedin.com/in/karol-piera-2a4986153)
