@@ -16,7 +16,7 @@ It spans the four years of my PhD and is organised in four blocks:
 | **HiCVerse orchestrator** | Human-in-the-loop automation (Dagster): discovers new public data, AI-drafted curation, curator-approved releases | 📄 with the preprint · preview on request |
 | **HiCVerse analysis** | Large-scale computational analysis of 3D genome organisation across 1,000+ maps | 📄 with the preprint · preview on request |
 
-➕ **HiCVerse API examples**: notebooks showing how to query HiCVerse programmatically. 🔜 coming soon
+➕ **[HiCVerse showcase](https://github.com/zenteka/hicverse-showcase)** ✅: a small Python client and notebooks that query the production API live: cohort comparisons (e.g. the *IKZF1* locus in lymphoid vs epithelial maps), contact decay for all maps in one request, and your own loops across the atlas.
 
 Live: [hicverse.unil.ch](https://hicverse.unil.ch) · Preprint: *HiCVerse: a human-in-the-loop, self-updating platform for 3D genomics* (coming soon · preview on request)
 
