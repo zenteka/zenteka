@@ -11,7 +11,7 @@ It spans the four years of my PhD and is organised in four blocks:
 
 | Repository | What it is | Status |
 |---|---|---|
-| **HiCVerse platform** | Full-stack web platform: FastAPI REST API, Angular + D3 front end, HiGlass, Docker Compose, CI/CD, Prometheus/Grafana | 🔜 public soon |
+| **[HiCVerse platform](https://github.com/CSOgroup/HiCVerse)** | Full-stack web platform: FastAPI REST API, Angular + D3 front end, HiGlass, Docker Compose, CI/CD, Prometheus/Grafana | ✅ public |
 | **HiCVerse pipeline** | Bioinformatics + data engineering: Nextflow pipelines harmonising public Hi-C (GEO, ENCODE, 4DN) into a multi-TB Delta Lake lakehouse | 📄 with the preprint · preview on request |
 | **HiCVerse orchestrator** | Human-in-the-loop automation (Dagster): discovers new public data, AI-drafted curation, curator-approved releases | 📄 with the preprint · preview on request |
 | **HiCVerse analysis** | Large-scale computational analysis of 3D genome organisation across 1,000+ maps | 📄 with the preprint · preview on request |
